@@ -5,7 +5,7 @@
 JCREA is a modern and fully responsive creative agency website built using HTML and CSS.
 The project was developed based on a Figma design provided during the HackSlash Web Development induction task.
 
-The website is designed to adapt smoothly across different screens sizes and devices while maintaining a clean and modern user interface.
+The website is designed to adapt smoothly across different screens size and devices while maintaining a clean and modern user interface.
 
 ---
 
